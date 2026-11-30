@@ -41,7 +41,7 @@ un lado y el lanzamiento de las nuevas películas por otro hacen que considere, 
 organizar un fandub. Esto quiere decir que tampoco daré mi consentimiento para organizar proyectos de fandub basados en 
 mi parche sin mi consentimiento.
 
-**Podéis acceder a los enlaces de los parches de Neon Genesis Evangelion [en su página de proyecto](https://tiovictor.romhackhispano.org/evangelion-64/) o en [su página de TraduSquare](https://tradusquare.es/proyectos/evangelion-64/){:target="_blank"}.**
+**Podéis acceder a los enlaces de los parches de Neon Genesis Evangelion [en su página de proyecto](https://tiovictor.romhackhispano.org/evangelion-64/) o en [su página de TraduSquare](https://tradusquare.es/proyectos/neon-genesis-evangelion/){:target="_blank"}.**
 
 Ahora, una necrológica un tanto prematura, me temo. **[BenJa - Kumo, el dueño de Project Sae, la página de fans de Project 
 Zero en español, ha anunciado que va a cerrar sus puertas.](https://www.projectsae.es/noticia-121.html){:target="_blank"}**
