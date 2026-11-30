@@ -31,6 +31,8 @@ main:
           url: /fragile-dreams-farewell-ruins-of-the-moon/
         - title: "MEDAL OF HONOR Y UNDERGROUND (PSX, DOBLAJE, V1.0)"
           url: /medal-of-honor-psx/
+        - title: "NEON GENESIS EVANGELION (N64, V1.0)"
+          url: /evangelion-64/
         - title: "OPERATION WINBACK (PS2, V1.0)"
           url: /operation-winback/
         - title: "OPERATION WINBACK 2: PROJECT POSEIDON (PS2, V1.0)"
@@ -39,6 +41,8 @@ main:
           url: /persona-3-fes/
         - title: "POLICENAUTS (PSX/SATURN, EN PROGRESO)"
           url: /policenauts/
+        - title: "PROJECT ZERO/FATAL FRAME 4 (WII, V1.0)"
+          url: /project-zero-fatal-frame-4/
         - title: "READY 2 RUMBLE (V1.0 PSX/V2.0 N64)"
           url: /ready-2-rumble-1/
         - title: "RESIDENT EVIL 1 (PSX/SATURN, DOBLAJE, V3.6 Y V4.2b)"
@@ -100,8 +104,6 @@ main:
           url: /goldeneye-007-colaboracion/
         - title: "Prisoner of Ice para PSX y Saturn"
           url: /prisoner-of-ice/
-        - title: "Project Zero/Fatal Frame 4"
-          url: /project-zero-fatal-frame-4/
         - title: "Resident Evil: Code Veronica doblado"
           url: /resident-evil-code-veronica-doblado-colaboracion/
   - title: "Otras modificaciones"

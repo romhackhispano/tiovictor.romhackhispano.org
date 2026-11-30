@@ -68,7 +68,7 @@ _**Utilidades necesarias para parchear tu copia de seguridad del juego**_
 **[Delta Patcher (para aplicar el parche al juego)](https://github.com/marco-calautti/DeltaPatcher/releases){:target="_blank"}**
 
 _**Tutoriales sobre cómo aplicar los parches**_  
-**[Cómo aplicar parches XDELTA](https://www.youtube.com/watch?v=KZkYtv9CT0s){:target="_blank"}**  
+**[Cómo aplicar parches XDELTA](https://tradusquare.es/guias/como-aplicar-parche-xdelta-juegos-cd-iso-bin-cue/){:target="_blank"}**  
 
 <h2 style="text-align: center;"><strong><a href="/silent-hill-1/">VOLVER</a></strong></h2>
 

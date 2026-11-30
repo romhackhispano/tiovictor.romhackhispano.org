@@ -55,6 +55,7 @@ comments: false
 [**DEAD SPACE EXTRACTION** (WII, V1.1)](/dead-space-extraction/)  
 [**EL MUNDO NUNCA ES SUFICIENTE** (N64, V1.0.1)](/el-mundo-nunca-es-suficiente-n64/)  
 [**FRAGILE DREAMS: FAREWELL RUINS OF THE MOON** (WII, V1.1)](/fragile-dreams-farewell-ruins-of-the-moon/)  
+[**NEON GENESIS EVANGELION** (N64, V1.0)](/evangelion-64/)  
 [**READY 2 RUMBLE** (N64, V2.0)](/ready-2-rumble-1/)  
 [**RESIDENT EVIL 2** (N64 Y NGC, RETRADUCCIÓN Y DOBLAJE, V2.3)](/resident-evil-2-dreamcast/)  
 [**RESIDENT EVIL 3: NEMESIS** (NGC, DOBLAJE, V1.1)](/resident-evil-3-nemesis/)  
