@@ -70,70 +70,87 @@ comments: false
  partidas del Laboratorio S3.
 * 3.6 - Corregido el documento "Diario del guarda" y una frase en el comedor.
 * 4.0 - Re-escritura completa y bastante liberal de los textos del juego hecha 
- entre 2015 y 2016. Múltiples cambios y correcciones:
-  - Remontaje de imagen y sonido del vídeo del primer zombi para que el 
-  final no sea tan abrupto.
-  - Varios diálogos que aparecían donde no debían han sido resueltos.
-  - Corregidas las posiciones de los textos del menú de opciones.
+entre 2015 y 2016. Múltiples cambios y correcciones:
+   - Remontaje de imagen y sonido del vídeo del primer zombi para que el 
+   final no sea tan abrupto.
+   - Varios diálogos que aparecían donde no debían han sido resueltos.
+   - Corregidas las posiciones de los textos del menú de opciones.
 * 4.1 - Convertida la traducción a la versión para Sega Saturn, tanto la 
 edición PAL europea como la NTSC-U estadounidense. No ha sido posible 
 editar todavía la versión NTSC-U de PSX. Otros cambios:
-  - La versión de Sega Saturn incluye todos los vídeos sin censura.
-  - Afinación de los tiempos de los subtítulos en varias escenas.
-  - Corrección de textos en varios documentos del Archivo.
-  - Cambiado el texto de la pantalla de muerte para que se pueda 
-    aplicar tanto a Chris como a Jill.
+   - La versión de Sega Saturn incluye todos los vídeos sin censura.
+   - Afinación de los tiempos de los subtítulos en varias escenas.
+   - Corrección de textos en varios documentos del Archivo.
+   - Cambiado el texto de la pantalla de muerte para que se pueda 
+     aplicar tanto a Chris como a Jill.
 * 4.2 - Versión que incluye parches con doblaje íntegro al castellano.
 - CAMBIOS PARA TODAS LAS VERSIONES:
-  - Implementación de los cambios de traducción de la versión 4.1 en 
-    las versiones de PlayStation.
-  - Implementación de la traducción en la, hasta ahora, intocable 
-    versión Director's Cut NTSC-U estadounidense (para los que quieran 
-    jugar a 60 Hz) de PlayStation, así como en la versión PAL inglesa 
-    que tendrá bastante gente en España.
-  - Implementación de la introducción sin censura en dichas versiones 
-    de habla inglesa.
-  - Retraducción y recentrado de los menús de guardado y carga de 
-    partida de PlayStation.
-  - Corrección de algunas erratas menores e inconsistencias en las 
-    preguntas dirigidas hacia el jugador.
-  - Corrección de un fallo original del juego en sus ediciones PAL en 
-    la que Wesker apuntaría con su pistola incorrectamente a la cámara 
-    en una escena de la ruta de Jill.
-  - Corrección de un fallo en la versión PAL para Saturn en el que el 
-    juego se colgaría en el pasillo que da al ascensor al helipuerto, 
-    jugando con Chris y con Jill y Rebecca vivas.
-  - Corrección de las animaciones en varias cinemáticas que no estaban 
-    sincronizadas. No se han podido corregir todas por motivos técnicos.
-  - Unificados todos los textos y nombres de objetos relacionados con 
-    el ropero.
-  - Otros ajustes menores en los textos.
+   - Implementación de los cambios de traducción de la versión 4.1 en 
+     las versiones de PlayStation.
+   - Implementación de la traducción en la, hasta ahora, intocable 
+     versión Director's Cut NTSC-U estadounidense (para los que quieran 
+     jugar a 60 Hz) de PlayStation, así como en la versión PAL inglesa 
+     que tendrá bastante gente en España.
+   - Implementación de la introducción sin censura en dichas versiones 
+     de habla inglesa.
+   - Retraducción y recentrado de los menús de guardado y carga de 
+     partida de PlayStation.
+   - Corrección de algunas erratas menores e inconsistencias en las 
+     preguntas dirigidas hacia el jugador.
+   - Corrección de un fallo original del juego en sus ediciones PAL en 
+     la que Wesker apuntaría con su pistola incorrectamente a la cámara 
+     en una escena de la ruta de Jill.
+   - Corrección de un fallo en la versión PAL para Saturn en el que el 
+     juego se colgaría en el pasillo que da al ascensor al helipuerto, 
+     jugando con Chris y con Jill y Rebecca vivas.
+   - Corrección de las animaciones en varias cinemáticas que no estaban 
+     sincronizadas. No se han podido corregir todas por motivos técnicos.
+   - Unificados todos los textos y nombres de objetos relacionados con 
+     el ropero.
+   - Otros ajustes menores en los textos.
 - CAMBIOS PARA LAS VERSIONES DOBLADAS:
-  - Doblaje íntegro del juego, con una adaptación nueva de la 
-    traducción, ajena al proyecto, y con un toque más peliculero y 
-    adulto. AVISO: esta nueva traducción incluye lenguaje soez.
-  - Eliminación de los subtítulos en las versiones dobladas.
+   - Doblaje íntegro del juego, con una adaptación nueva de la 
+     traducción, ajena al proyecto, y con un toque más peliculero y 
+     adulto. AVISO: esta nueva traducción incluye lenguaje soez.
+   - Eliminación de los subtítulos en las versiones dobladas.
 * 4.2b - Correcciones menores:
-  - Quitados los subtítulos de las FMV en la versión PAL francesa con 
-    doblaje.
-  - Corregido el texto de "Pulsa cualquier botón" en la pantalla de 
-    título de los parches para Sega Saturn.
-  - Corregido el texto "VestíbuloB" en la pantalla de guardado/carga en 
-    las versiones para Sega Saturn.
-  - Corregida una mala transición durante la introducción en las 
-    versiones dobladas para Sega Saturn.
-  - Corregidos varios defectos visuales en los iconos de los objetos 
-    tras recogerlos en ciertas habitaciones puntuales, donde se 
-    mostrarían en negro.
-  - Añadido el final sin censura de Chris sobreviviendo solo a la 
-    versión para PlayStation.
-  - Restaurado el logo completo de Capcom en las versiones NTSC-U para 
-    PlayStation.
-  - Otros fallos menores corregidos.
+   - Quitados los subtítulos de las FMV en la versión PAL francesa con 
+     doblaje.
+   - Corregido el texto de "Pulsa cualquier botón" en la pantalla de 
+     título de los parches para Sega Saturn.
+   - Corregido el texto "VestíbuloB" en la pantalla de guardado/carga en 
+     las versiones para Sega Saturn.
+   - Corregida una mala transición durante la introducción en las 
+     versiones dobladas para Sega Saturn.
+   - Corregidos varios defectos visuales en los iconos de los objetos 
+     tras recogerlos en ciertas habitaciones puntuales, donde se 
+     mostrarían en negro.
+   - Añadido el final sin censura de Chris sobreviviendo solo a la 
+     versión para PlayStation.
+   - Restaurado el logo completo de Capcom en las versiones NTSC-U para 
+     PlayStation.
+   - Otros fallos menores corregidos.
 * 4.2c - Añadido soporte para las versiones para PC. Las versiones hotfix3 de 
  GOG y la Classic ReBIRTH 1.1.3 han sido las referencias para el 
  testeo. También se incluye soporte para la versión europea en CD.
  No hay cambios en el resto de versiones.
+* 4.3 - Correcciones y añadido de texturas HD para PC:
+   - Corregido el fallo en el que la foto de Barry mostraba la cuarta 
+     página en inglés en el mod para Classic ReBIRTH.
+   - Comprobado que el parche para GOG sigue funcionando con la versión 
+     1.0 hotfix4.
+   - Gracias a los últimos cambios en el mod Classic ReBIRTH, la carpeta 
+     bio1dc ha dejado de cargarse con el juego, así que el fallo en el 
+     que no se podía salir de las habitaciones de guardado si esta 
+     carpeta estaba presente ha dejado de producirse.
+   - Añadido el kit de texturas HD para Classic ReBIRTH/mod HD de teamx.
+     En el momento de lanzar este parche, el mod Classic ReBIRTH ha sido 
+     actualizado para cargar texturas HD de forma independiente al mod de 
+     teamx, pero no carga todas las texturas (fallarán documentos del 
+     archivo y fuentes, entre otros). El pack entero ha sido verificado 
+     con una versión de Classic ReBIRTH anterior.
+   - Añadido el kit de texturas HD para la versión de PlayStation con el 
+     emulador Duckstation.
 
 <a name="punto2"></a>
 ### Cómo aplicar un parche .XDELTA

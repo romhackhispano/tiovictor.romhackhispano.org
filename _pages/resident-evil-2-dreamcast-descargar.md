@@ -102,10 +102,10 @@ equipo de FFMpeg, el equipo de ImageMagick, Stenzek (Duckstation).
    créditos del juego (o dejándolos solo en vuestros vídeos, pero 
    quitándolos del propio juego). Sabemos quiénes sois.
 
-<h3 style="text-align: center;">PARCHE DE TRADUCCIÓN Y DOBLAJE:</h3>
+<h3 style="text-align: center;">PARCHES DE TRADUCCIÓN Y DOBLAJE:</h3>
 
 <center>
-<a href="https://www.mediafire.com/folder/wf2mvdcw01g09/RE2DOB" class="btn btn--primary btn--x-large" target="_blank">Carpeta de MEDIAFIRE</a> <a href="https://mega.nz/folder/lJ0nRQCL#MduF8MOHM2uHpug5xkxxEA" class="btn btn--primary btn--x-large" target="_blank">Carpeta de MEGA</a>
+<a href="https://www.mediafire.com/folder/wf2mvdcw01g09/RE2DOB" class="btn btn--primary btn--x-large" target="_blank">MEDIAFIRE</a> <a href="https://mega.nz/folder/lJ0nRQCL#MduF8MOHM2uHpug5xkxxEA" class="btn btn--primary btn--x-large" target="_blank">MEGA</a> <a href="https://tradusquare.es/proyectos/resident-evil-2/" class="btn btn--primary btn--x-large" target="_blank">TRADUSQUARE</a>
 </center><br>
 
 _**Utilidades necesarias para parchear tu copia de seguridad del juego**_  

@@ -1,5 +1,5 @@
 ---
-title: "Resident Evil 2 (Doblaje, v2.2)"
+title: "Resident Evil 2 (Doblaje, v2.3b)"
 permalink: /resident-evil-2-dreamcast/
 header:
   overlay_image: /img/headers/pages/ResidentEvil2Header.jpg

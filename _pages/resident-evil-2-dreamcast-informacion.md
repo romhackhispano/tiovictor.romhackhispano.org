@@ -73,16 +73,16 @@ Castellano y nueva revisión de textos:
      que quieran jugar con el juego tal cual salió de CD o a la última 
      versión publicada por GOG.com y otro para jugar con el sistema 
      Classic ReBIRTH de Gemini.
-     - ¡AVISO IMPORTANTE! Por motivos ajenos a nuestra voluntad, en 
-       estos momentos no es posible tener una traducción de textos 
-       completa para la versión Classic ReBIRTH.
-       En concreto, se mantiene en inglés lo siguiente:
-       - Todos los textos del Extreme Battle dentro de los niveles.
-       - Las pantallas de final de juego y estadísticas 
-         («¡Enhorabuena!»).
-       - Podrían mostrarse cortados los textos al terminar partidas 
-       con Hunk y Tofu, así como los textos que hablan sobre Brad.
-       Todo esto se intentará corregir en una versión posterior.
+      - ¡AVISO IMPORTANTE! Por motivos ajenos a nuestra voluntad, en 
+        estos momentos no es posible tener una traducción de textos 
+        completa para la versión Classic ReBIRTH.
+        En concreto, se mantiene en inglés lo siguiente:
+        - Todos los textos del Extreme Battle dentro de los niveles.
+        - Las pantallas de final de juego y estadísticas 
+          («¡Enhorabuena!»).
+        - Podrían mostrarse cortados los textos al terminar partidas 
+        con Hunk y Tofu, así como los textos que hablan sobre Brad.
+        Todo esto se intentará corregir en una versión posterior.
    - Corregido el fallo en todas las versiones en el que las 
      descripciones del inventario con más de una ventana de texto se 
      cerraban solas al cabo de unos segundos.
@@ -125,6 +125,9 @@ fallos en Dreamcast subtitulada:
      subtitulada para Dreamcast.
    - Revisados los textos de los subtítulos en las versiones subtituladas 
      para Dreamcast y Nintendo 64, tomando algunos elementos del doblaje.
+* 2.3b - Añadido de texturas HD para el emulador de PlayStation 
+       (DuckStation). No se han cambiado las versiones de los contenidos 
+       parcheados.
 
 <a name="punto2"></a>
 ### Cómo aplicar un parche .XDELTA

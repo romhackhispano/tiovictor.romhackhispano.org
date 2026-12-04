@@ -73,16 +73,16 @@ nuestras traducciones y doblajes sin permiso y quitando los créditos del
 juego (o dejándolos solo en vuestros vídeos, pero quitándolos del propio 
 juego). Sabemos quiénes sois.*
 
-<h3 style="text-align: center;">PARCHE DE TRADUCCIÓN SIN DOBLAJE (V3.6 FINAL 2010):</h3>
+<h3 style="text-align: center;">PARCHES DE TRADUCCIÓN SIN DOBLAJE (V3.6 FINAL 2010):</h3>
 
 <center>
 <a href="https://www.mediafire.com/file_premium/exxcw7d72j8anpe/REDC-V36.rar/file" class="btn btn--primary btn--x-large" target="_blank">MEDIAFIRE</a> <a href="https://mega.nz/file/IBUAkLRA#MBRMMFKk2DKND6GxVbel8dZnDRXsK059igCXZQeiZq0" class="btn btn--primary btn--x-large" target="_blank">MEGA</a>
 </center>
 
-<h3 style="text-align: center;">PARCHE DE TRADUCCIÓN Y DOBLAJE (V4.2b 2024 PARA PSX Y SATURN):</h3>
+<h3 style="text-align: center;">PARCHES DE TRADUCCIÓN Y DOBLAJE (V4.3 2026)</h3>
 
 <center>
-<a href="https://www.mediafire.com/folder/5frfpffnsvg9i/REDC_DOB" class="btn btn--primary btn--x-large" target="_blank">Carpeta de MEDIAFIRE</a> <a href="https://mega.nz/folder/hcdVmQLR#rTq2AVpd8NHbsfOgEk_8OA" class="btn btn--primary btn--x-large" target="_blank">Carpeta de MEGA</a>
+<a href="https://www.mediafire.com/folder/5frfpffnsvg9i/REDC_DOB" class="btn btn--primary btn--x-large" target="_blank">MEDIAFIRE</a> <a href="https://mega.nz/folder/hcdVmQLR#rTq2AVpd8NHbsfOgEk_8OA" class="btn btn--primary btn--x-large" target="_blank">MEGA</a> <a href="https://tradusquare.es/proyectos/resident-evil-director/" class="btn btn--primary btn--x-large" target="_blank">TRADUSQUARE</a>
 </center><br>
 
 _**Utilidades necesarias para parchear tu copia de seguridad del juego**_  

@@ -46,6 +46,22 @@ comments: false
    - Reescritas las instrucciones para aplicar el parche en Dreamcast 
    por estar incompletas (por un lado) y por actualización del programa 
    Universal Dreamcast Patcher (por el otro).
+* 1.2 - Lanzamiento del parche en PC SourceNext/Classic ReBIRTH:
+   - Se ha publicado el parche de retraducción y doblaje para las 
+   versiones PC SourceNext compatibles con la Classic ReBIRTH (ahora 
+   compatibles con Steam siguiendo las instrucciones de Classic 
+   ReBIRTH).
+   - Se han incluido packs de texturas en castellano para los mods de 
+   texturas HD, totalmente hechas de cero, compatibles con Classic 
+   ReBIRTH/teamx/Seamless HD (PC) y con Duckstation (PlayStation).
+   - En el momento de lanzar este parche, el mod Classic ReBIRTH ha sido 
+   actualizado para cargar texturas HD de forma independiente al mod de 
+   teamx, pero no carga todas las texturas (fallarán fuentes y otros 
+   gráficos menores). El pack entero ha sido verificado con una versión 
+   de Classic ReBIRTH anterior.
+   - Se ha corregido un defecto visual en las texturas HD del mapa del 
+   centro de la ciudad que ocultaba varias habitaciones ya vistas, como 
+   el interior de la oficina del periódico.
 
 <a name="punto2"></a>
 ### Cómo aplicar un parche .XDELTA
